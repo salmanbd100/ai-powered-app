@@ -5,10 +5,10 @@ import remarkGfm from 'remark-gfm';
 import type { Message } from '@/types/chat';
 
 const SUGGESTIONS = [
-   "What's your experience with React & TypeScript?",
-   'Tell me about your international projects',
-   'What makes you a strong remote engineer?',
-   'Walk me through a challenging project',
+   'How do you use AI agents day to day?',
+   'What did you build at Cefalo?',
+   'Why Forward Deployed Engineering?',
+   'Are you open to relocation?',
 ];
 
 type Props = {
@@ -39,8 +39,9 @@ const ChatMessages = ({ messages, onSuggestion }: Props) => {
                   Hi, I'm Salman 👋
                </h2>
                <p className="text-sm text-muted-foreground max-w-sm">
-                  Senior Frontend Engineer with 9+ years of experience. Ask me
-                  anything about my work, skills, or availability.
+                  Senior Software Engineer focused on agentic AI development and
+                  Forward Deployed Engineering, with 9+ years of experience. Ask
+                  me anything about my work, skills, or availability.
                </p>
             </div>
             {onSuggestion && (

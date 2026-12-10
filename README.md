@@ -4,7 +4,7 @@ An AI "digital twin" of me, built so recruiters and hiring managers can ask abou
 
 **Live demo:** [ai-powered-app-client.vercel.app](https://ai-powered-app-client.vercel.app/)
 
-> Try: _"What's your experience with React & TypeScript?"_ or _"Walk me through a challenging project."_
+> Try: _"How do you use AI agents day to day?"_ or _"Why Forward Deployed Engineering?"_
 
 ---
 
@@ -101,6 +101,6 @@ This starts both apps: the client on `http://localhost:5173` and the API on `htt
 
 ## About me
 
-I'm **Salman Rahman**, a Senior Frontend Engineer with 9+ years of experience in React, TypeScript and Next.js, currently at Cefalo working with a Norwegian public-sector client.
+I'm **Salman Rahman**, a Senior Software Engineer focused on agentic AI development and Forward Deployed Engineering, with 9+ years of experience. I'm currently at Cefalo working with Norwegian clients.
 
 [Website](https://www.salmanrahman.com) · [LinkedIn](https://www.linkedin.com/in/salmanbd/) · [GitHub](https://github.com/salmanbd100) · [Email](mailto:salman.bd100@gmail.com)

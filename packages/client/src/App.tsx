@@ -22,7 +22,8 @@ function App() {
                   Salman Rahman
                </h1>
                <p className="text-xs text-muted-foreground mt-0.5 truncate">
-                  Senior Frontend Engineer · React · TypeScript · Next.js
+                  Senior Software Engineer · AI Agents · Forward Deployed
+                  Engineering
                </p>
             </div>
             <div className="flex items-center gap-3">
